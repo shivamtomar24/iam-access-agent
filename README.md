@@ -181,6 +181,3 @@ docker-compose.yml   .github/workflows/ci.yml   docs/screenshots/
 - Time-bound access with automatic expiry, and periodic access reviews for high-sensitivity apps
 - Real SCIM provisioning connector, and email or Slack notifications to approvers
 - Multi-stage approval (manager → application owner) for high-sensitivity roles
-# iam-access-agent
-# iam-access-agent
-# iam-access-agent
